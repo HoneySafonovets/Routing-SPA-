@@ -6,6 +6,10 @@
  * assistant, and build it in small, understood steps. Replace this component as
  * you go, and record each decision in CHANGELOG.md.
  */
+import { AboutPage } from './pages/AboutPage.tsx';
+import { HomePage } from './pages/HomePage';
+import { NotFoundPage } from './pages/NotFoundPage';
+
 export function App() {
   return (
     <main>
