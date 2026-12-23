@@ -19,6 +19,7 @@ export function App() {
         <Route index element={<HomePage />} />
         <Route path="about" element={<AboutPage />} />
         <Route path="*" element={<NotFoundPage />} />
+        <Route path="search/:name" element={<HomePage />} />
       </Route>
     </Routes>
   );

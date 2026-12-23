@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react';
-import { useSearchParams } from 'react-router';
+import { useParams, useSearchParams } from 'react-router';
+import { SearchBar } from '../components/SearchBar';
 import { fetchCharacters } from '../api/characters';
 import type { CharactersResponse } from '../types/character';
 
 export function HomePage() {
+  const { name = '' } = useParams();
   const [searchParams, setSearchParams] = useSearchParams();
   const requestedPage = Number(searchParams.get('page'));
   const page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
@@ -25,6 +27,7 @@ export function HomePage() {
   return (
     <>
       <h1>Character Catalog</h1>
+      <SearchBar key={name} initialSearch={name} />
       <CharacterList key={page} page={page} onPageChange={changePage} />
     </>
   );
