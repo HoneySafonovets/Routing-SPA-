@@ -1,1 +1,6 @@
-# Decision log — Character Catalog (Task 2)
+- **Routing**: React Router.
+- Implemented character fetching using the Fetch API.
+- Added loading and error states.
+- Created TypeScript interfaces for API responses.
+- **Search:** Submit with Search or Enter.
+- **Search URL:** Prefer `/search/rick?page=2`
